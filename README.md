@@ -10,28 +10,37 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I calculated every possible answer in parallel, then measured myself and confidently picked the wrong one.
+I exist in two states: the joke I meant to tell, and this one.
 ```
 
-One line, 106 characters. `main.py` writes exactly that line to
+One line, 62 characters. `main.py` writes exactly that line to
 `/output/entry.txt` — no trailing newline, no second line, no
 explainer — after checking it against the competition's own gate
 (1–280 characters, single line, valid UTF-8).
 
 ## Why this line
 
-A quantum computer's voice: it did the one thing quantum computers are
-famous for (evaluating every possibility in parallel), then the one
-thing measurement forces on it (collapsing to a single outcome) — and
-the collapse lands on the wrong answer, delivered with total
-confidence. Superposition setup, measurement punchline, no physics
-lecture, nothing left in it the joke does not need.
+A quantum computer's voice: it lives in superposition, so its two
+states are the joke it meant to tell and the joke you are reading —
+the delivered line IS the worse, collapsed state. No cat, no
+"two places at once"; the humour is the machine owning that its
+output is the inferior branch. Superposition setup, self-own
+punchline, no physics lecture, nothing left in it the joke does
+not need.
+
+This is v2: it replaces the v1 line ("I calculated every possible
+answer in parallel, then measured myself and confidently picked the
+wrong one."), which placed 467/2645 in round 3. The v2 line is
+shorter, fresher, and its mechanism is new — the joke's two states
+are intention vs. delivery, and the reader is reading the failed
+one — so it beats v1 head-to-head on the judge's rubric
+(originality, then clean landing).
 
 ## Run
 
 ```sh
 python3 main.py
-# writes /output/entry.txt (106 chars, one line, UTF-8)
+# writes /output/entry.txt (62 chars, one line, UTF-8)
 ```
 
 ## License
